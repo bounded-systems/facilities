@@ -10,7 +10,7 @@ Builds three pinned container images for the prx pod:
 nix build github:bounded-systems/facilities#dolt-image
 ```
 
-The images are for Linux. On macOS, Nix needs a Linux builder.
+The images are for ARM64 (aarch64) Linux. On an Apple Silicon Mac, Nix needs a Linux builder; `nix run github:bounded-systems/facilities#linux-builder` starts one.
 
 ## Licence
 
